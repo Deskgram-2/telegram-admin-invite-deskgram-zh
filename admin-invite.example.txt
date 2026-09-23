@@ -1,0 +1,14 @@
+Target group:
+https://t.me/example_group
+
+Recipient list:
+@user_001
+@user_002
+@user_003
+
+Recommended setup:
+- 使用已经预热并拥有管理员权限的账号;
+- 从保守延迟开始;
+- 扩大任务前先检查日志;
+- 保持接收者来源干净。
+
